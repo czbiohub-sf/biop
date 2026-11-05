@@ -1,0 +1,9 @@
+{
+    "board_id": "4D8601",
+    "valve_ids": {
+        "piezo": "1",
+        "source": "2",
+        "vacuum": "3",
+        "pressure": "4"
+    }
+}
