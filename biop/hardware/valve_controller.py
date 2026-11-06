@@ -85,7 +85,7 @@ class ValveCon(QObject):
         self.ioboard.set_output(self.vacuum_id, on)
         # Connect pressure line to atmosphere when not in use
         self.ioboard.set_output(self.pressure_id, False)
-        self.ioboard.set_output(self.source_id, not on)
+        self.ioboard.set_output(self.source_id, on)
         self.update_vacuum_valve.emit(on)
 
         logging.debug(f"Vacuum connected to line: {on}")
@@ -100,7 +100,7 @@ class ValveCon(QObject):
         which needs to be depressed by user."""
         # Connect vacuum line to atmosphere when not in use
         self.ioboard.set_output(self.vacuum_id, False)
-        self.ioboard.set_output(self.pressure_id, on)
+        self.ioboard.set_output(self.pressure_id, not on)
         self.update_vacuum_valve.emit(not on)
         self.ioboard.set_output(self.source_id, on)
 
@@ -148,12 +148,19 @@ class ValveCon(QObject):
         self.update_piezo_valve.emit(False)
 
     def set_idle(self):
-        """Close piezo connection and disconnect both vacuum and pressure lines."""
+        """Port piezo valve to waste, degas vacuum/pressure valve to atmostphere,
+        and connect source to degassed vacuum line.
+        """
         self.connect_piezo(False)
 
+        # Degas vacuum valve to atmosphere
         self.ioboard.set_output(self.vacuum_id, False)
-        self.update_vacuum_valve.emit(False)
 
+        # Connect source valve to degassed vacuum line
+        self.update_vacuum_valve.emit(True)
+        self.ioboard.set_output(self.source_id, False)
+
+        # If pressure valve exists, degas pressure valve to atmosphere
         self.ioboard.set_output(self.pressure_id, False)
 
 
