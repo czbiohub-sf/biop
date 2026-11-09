@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__
+*.egg-info
+venv/
+
+# Local tests/data
+validation/TEMP/*
+validation/TEMP/SNAPS/*
+validation/TEMP/MISC/*
+biop/scripts/SNAPS/*
+
+# Local configs
+**/local/*
+
+# Gitkeep
+!.gitkeep
