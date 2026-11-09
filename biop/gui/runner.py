@@ -491,15 +491,15 @@ class Runner(QObject):
         """Save current inkplate calibration."""
         box = Popup(
             "Save inkplate",
-            "Are you sure you want to overwrite the previously saved printplate calibration?",
+            "Are you sure you want to overwrite the previously saved inkplate calibration?",
             yn=True,
         )
         res = box.exec()
         if res == Popup.Yes:
             self.nav.inkplate.save()
             box = Popup(
-                "Save printplate",
-                "Printplate calibration saved.",
+                "Save inkplate",
+                "Inkplate calibration saved.",
             )
             _ = box.exec()
 
