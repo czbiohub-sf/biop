@@ -108,16 +108,16 @@ detachment_x_speed = 10000 # um / sec; 46000 is max (see hardware/configs/../zab
 detachment_pause = 1 # s (previously 1, changed to 0.5 for mich)
 
 # Pre-defined print shapes
-BOLUS = 0
-TUBE = 1
+BOLUS = 0 # ie. spheroid
+TUBE = 1 # ie. cylinder
 
 # Select print shape
 shape = 0 #see pre-defined print shapes above
 
 # ---------------------------
-# Bolus printing
+# Bolus (spheroid) printing
 # ---------------------------
-bolus_expel_step = 0.02 #um
+bolus_expel_step = 0.02 # um
 bolus_expel_speed = 1 # um / sec
 
 bolus_pre_print_pause = 0 # sec, if pausing without motion
@@ -126,7 +126,7 @@ bolus_post_print_pause_z_gap = 100 # um
 bolus_post_print_pause_z_speed = 10000 # um / sec; 3500 is max (see hardware/configs/../zaber.json)
 
 # ---------------------------
-# Tube printing
+# Tube (cylinder) printing
 # ---------------------------
 print_tube_along_x = True # Only sets orientation for single tube (print_once.py) and doesn't affect orientation for array of tubes (print_array.py)
 
