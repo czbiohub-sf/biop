@@ -1,5 +1,5 @@
 # BiOP
-Python control scripts for the organoid printer.
+Python GUI and control scripts for the Biohub Organoid Printer (BiOP).
 
 ## Dependencies
 
@@ -44,13 +44,7 @@ To start the GUI:
 1. Navigate to `biop/gui/`
 2. Run `python runner.py`
 
-See full SOP in `SOP.pdf` for more details, including hardware startup.
-
-## Hardware/firmware
-
-For LED setup instructions on initial instrument build, see README in`firmware/LED/`.
-
-For fluidics details, see README and schematics in `fluidics/`.
+See full SOP in `SOP/SOP.pdf` for more details, including hardware startup.
 
 ## Other notes
 
@@ -62,6 +56,12 @@ However, the estimated time may not match actual exacution time in case of commu
 In scripts where this timing mismatch has repeatedly been observed, a retry loop is implemented. This loop catches the "Piezo in motion" exception and re-attempts the next piezo motion until it executes. The measured delay in these cases is typically ~200 ms. 
 
 The retry loop is primarily needed where slow and large piezo motion is required. Specifically, it's currently used for tube printing in`scripts/print_once.py` and `scripts/print_array.py` and G-code execution in `hardware/gcode_executor.py`.
+
+### Hardware/firmware
+
+For LED setup instructions on initial instrument build, see README in`firmware/LED/`.
+
+For fluidics details, see README and schematics in `fluidics/`.
 
 ### G-code
 G-code is a new feature still in testing.
@@ -85,8 +85,7 @@ This repo may include or depend on third-party software and libraries, each of w
 If you believe you have found a security issue, please responsibly disclose by contacting us at security@chanzuckerberg.com.
 
 ### Code of conduct
-
 This project adheres to the Contributor Covenant code of conduct. By participating, you are expected to uphold this code. Please report unacceptable behavior to opensource@chanzuckerberg.com.
 
 ## Acknowledgements
-BiOP was developed by Michelle W.L. Khoo (mwlkhoo), as a member of Rafael-Gomez Sjoberg's (rafa-gomez-s) Bioengineering team at Biohub. BiOP was validated and run by Austin Graham, as a Biohub collaborative post-doc fellow from Zev Gartner's lab at UCSF.
+BiOP was developed by Michelle W.L. Khoo (@mwlkhoo), as a member of Rafael-Gomez Sjoberg's @rafa-gomez-s) Bioengineering team at Biohub. BiOP was validated and run by Austin Graham, as a Biohub collaborative post-doc fellow from Zev Gartner's lab at UCSF.
