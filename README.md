@@ -68,11 +68,19 @@ Zaber's G-code API requires that all stages are homed before starting its data s
 5. Close Zaber Launcher
 6. Open BiOP GUI and rerun `run_gcode.py`
 
-## License
+## Repository
 
+### License
 This software is licensed under the BSD 3-Clause License and hardware designs are licensed under the CERN-OHL-W License. See `LICENSE` and `HARDWARE_LICENSE` for full details.
 
 This repo may include or depend on third-party software and libraries, each of which is licensed under its own terms. Where applicable, these licenses are provided in `THIRD_PARTY_LICENSES/` and noted in source files.
+
+### Reporting security issues
+If you believe you have found a security issue, please responsibly disclose by contacting us at security@chanzuckerberg.com.
+
+### Code of conduct
+
+This project adheres to the Contributor Covenant code of conduct. By participating, you are expected to uphold this code. Please report unacceptable behavior to opensource@chanzuckerberg.com.
 
 ## Acknowledgements
 BiOP was developed by Michelle W.L. Khoo (mwlkhoo), as a member of Rafael-Gomez Sjoberg's (rafa-gomez-s) Bioengineering team at Biohub. BiOP was validated and run by Austin Graham, as a Biohub collaborative post-doc fellow from Zev Gartner's lab at UCSF.
