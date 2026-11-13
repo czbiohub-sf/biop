@@ -1433,7 +1433,7 @@
 	)
 	(polyline
 		(pts
-			(xy 187.325 77.47) (xy 198.12 77.47)
+			(xy 186.055 85.09) (xy 196.85 85.09)
 		)
 		(stroke
 			(width 0)
@@ -1450,6 +1450,16 @@
 			(type default)
 		)
 		(uuid "47abe124-529c-4c9c-a677-b929c572aa25")
+	)
+	(wire
+		(pts
+			(xy 124.46 36.83) (xy 166.37 36.83)
+		)
+		(stroke
+			(width 0)
+			(type dash_dot_dot)
+		)
+		(uuid "4f813ec1-3f3f-4eff-a32d-4b393c9a0f26")
 	)
 	(wire
 		(pts
@@ -1543,16 +1553,6 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 36.83) (xy 166.37 36.83)
-		)
-		(stroke
-			(width 0)
-			(type dash_dot_dot)
-		)
-		(uuid "bfe1ff86-9334-4143-9495-d8bbed093c3f")
-	)
-	(wire
-		(pts
 			(xy 166.37 124.46) (xy 187.96 124.46)
 		)
 		(stroke
@@ -1593,7 +1593,7 @@
 	)
 	(polyline
 		(pts
-			(xy 187.325 73.66) (xy 198.755 73.66)
+			(xy 186.055 81.28) (xy 197.485 81.28)
 		)
 		(stroke
 			(width 0)
@@ -1622,8 +1622,8 @@
 		(uuid "f9074d3d-e570-4132-ae58-ed453bdf315a")
 	)
 	(rectangle
-		(start 63.5 32.131)
-		(end 126.111 41.021)
+		(start 58.42 32.131)
+		(end 121.031 41.021)
 		(stroke
 			(width 0)
 			(type solid)
@@ -1657,20 +1657,44 @@
 		)
 		(uuid c75c8c91-1fc2-4103-ae49-ab170c7e16ef)
 	)
-	(text "See pressure source options\nbelow for tubing type here"
+	(rectangle
+		(start 143.51 16.51)
+		(end 224.79 64.77)
+		(stroke
+			(width 0.254)
+			(type dot)
+		)
+		(fill
+			(type none)
+		)
+		(uuid c8aec8b1-c470-4bec-83d8-e5a8689307e2)
+	)
+	(text "Within thermal enclosure"
 		(exclude_from_sim no)
-		(at 128.778 41.91 0)
+		(at 222.25 61.468 0)
+		(effects
+			(font
+				(size 1.651 1.651)
+				(italic yes)
+			)
+			(justify right)
+		)
+		(uuid "01b77600-9882-4501-b0c2-4c1832ff987f")
+	)
+	(text "See pressure source option\nfor corresponding tubing here"
+		(exclude_from_sim no)
+		(at 136.906 26.162 0)
 		(effects
 			(font
 				(size 1.651 1.651)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "026f40f1-0f8a-4fbe-8494-a5bb3a7cd436")
 	)
 	(text "Pressure source\n(see below for syringe vs house air schematic)"
 		(exclude_from_sim no)
-		(at 94.742 36.83 0)
+		(at 89.662 36.83 0)
 		(effects
 			(font
 				(size 1.651 1.651)
@@ -1714,7 +1738,7 @@
 	)
 	(text "1/16\" ID vacuum tubing"
 		(exclude_from_sim no)
-		(at 215.773 73.66 0)
+		(at 214.503 81.28 0)
 		(effects
 			(font
 				(size 1.651 1.651)
@@ -1803,7 +1827,7 @@
 	)
 	(text "0.01\" ID PEEK tubing"
 		(exclude_from_sim no)
-		(at 213.741 77.724 0)
+		(at 212.471 85.344 0)
 		(effects
 			(font
 				(size 1.651 1.651)
@@ -2126,6 +2150,72 @@
 	)
 	(symbol
 		(lib_id "bioe_pneumatics:port-directionless")
+		(at 124.46 36.83 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4b5f2818-1d7f-4c2c-b792-b0a99e4bbbd4")
+		(property "Reference" "P5"
+			(at 120.142 37.338 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "~"
+			(at 121.6025 35.56 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 124.46 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 124.46 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 124.46 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin ""
+			(uuid "4be0d7df-6c03-41e5-af2a-9abbbe21412c")
+		)
+		(instances
+			(project "BiOP-fluidics"
+				(path "/b8cfcf4a-7b56-4eb6-a726-ad3b93598b1d"
+					(reference "P5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "bioe_pneumatics:port-directionless")
 		(at 194.31 44.45 180)
 		(unit 1)
 		(exclude_from_sim no)
@@ -2192,7 +2282,6 @@
 		)
 	)
 	(symbol
-		(lib_name "bioe_pneumatics:valve-3pos-solenoid")
 		(lib_id "bioe_pneumatics:valve-3pos-solenoid")
 		(at 116.84 68.58 0)
 		(unit 1)
@@ -2530,72 +2619,6 @@
 		)
 	)
 	(symbol
-		(lib_id "bioe_pneumatics:port-directionless")
-		(at 129.54 36.83 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7ae32bc2-dcb4-4c20-a1b4-c6d1e3833c35")
-		(property "Reference" "P5"
-			(at 125.222 37.338 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "~"
-			(at 126.6825 35.56 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 129.54 36.83 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 129.54 36.83 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 129.54 36.83 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin ""
-			(uuid "a6f1b1be-5ef7-4590-b477-dc34157d265f")
-		)
-		(instances
-			(project "BiOP-fluidics"
-				(path "/b8cfcf4a-7b56-4eb6-a726-ad3b93598b1d"
-					(reference "P5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "bioe_pneumatics:reservoir-vented")
 		(at 207.01 38.1 0)
 		(unit 1)
@@ -2862,7 +2885,6 @@
 		)
 	)
 	(symbol
-		(lib_name "bioe_pneumatics:valve-3pos-solenoid")
 		(lib_id "bioe_pneumatics:valve-3pos-solenoid")
 		(at 157.48 33.02 0)
 		(unit 1)
@@ -2935,7 +2957,6 @@
 		)
 	)
 	(symbol
-		(lib_name "bioe_pneumatics:valve-3pos-solenoid")
 		(lib_id "bioe_pneumatics:valve-3pos-solenoid")
 		(at 179.07 138.43 0)
 		(unit 1)
@@ -3209,7 +3230,6 @@
 		)
 	)
 	(symbol
-		(lib_name "bioe_pneumatics:valve-3pos-solenoid")
 		(lib_id "bioe_pneumatics:valve-3pos-solenoid")
 		(at 185.42 33.02 0)
 		(unit 1)
