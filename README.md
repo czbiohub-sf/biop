@@ -44,7 +44,13 @@ To start the GUI:
 1. Navigate to `biop/gui/`
 2. Run `python runner.py`
 
-For secondary operations like piezo validation or LED setup, see READMEs in `validation/` and `firmware/LED/` respectively.
+See full SOP in `SOP.pdf` for more details, including hardware startup.
+
+## Hardware/firmware
+
+For LED setup instructions on initial instrument build, see README in`firmware/LED/`.
+
+For fluidics details, see README and schematics in `fluidics/`.
 
 ## Other notes
 
