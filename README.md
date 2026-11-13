@@ -88,4 +88,4 @@ If you believe you have found a security issue, please responsibly disclose by c
 This project adheres to the Contributor Covenant code of conduct. By participating, you are expected to uphold this code. Please report unacceptable behavior to opensource@chanzuckerberg.com.
 
 ## Acknowledgements
-BiOP was developed by Michelle W.L. Khoo (@mwlkhoo), as a member of Rafael-Gomez Sjoberg's @rafa-gomez-s) Bioengineering team at Biohub. BiOP was validated and run by Austin Graham, as a Biohub collaborative post-doc fellow from Zev Gartner's lab at UCSF.
+BiOP was developed by Michelle W.L. Khoo (@mwlkhoo), as a member of Rafael-Gomez Sjoberg's (@rafa-gomez-s) Bioengineering team at Biohub. BiOP was validated and run by Austin Graham, as a Biohub collaborative post-doc fellow from Zev Gartner's lab at UCSF.
