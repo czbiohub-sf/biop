@@ -1391,6 +1391,16 @@
 		)
 		(uuid "27dd8b6e-44a2-4266-9b62-7818a45e871f")
 	)
+	(polyline
+		(pts
+			(xy 184.912 86.36) (xy 195.707 86.36)
+		)
+		(stroke
+			(width 0)
+			(type dash_dot_dot)
+		)
+		(uuid "2d40e231-9de9-41f0-a873-a6a2401a26eb")
+	)
 	(wire
 		(pts
 			(xy 200.66 35.56) (xy 200.66 44.45)
@@ -1423,7 +1433,7 @@
 	)
 	(polyline
 		(pts
-			(xy 186.055 85.09) (xy 196.85 85.09)
+			(xy 184.912 82.55) (xy 195.707 82.55)
 		)
 		(stroke
 			(width 0)
@@ -1433,7 +1443,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 36.83) (xy 172.72 36.83)
+			(xy 127 36.83) (xy 172.72 36.83)
 		)
 		(stroke
 			(width 0)
@@ -1593,7 +1603,7 @@
 	)
 	(polyline
 		(pts
-			(xy 186.055 81.28) (xy 197.485 81.28)
+			(xy 184.912 78.74) (xy 196.342 78.74)
 		)
 		(stroke
 			(width 0)
@@ -1612,8 +1622,8 @@
 		(uuid "f9074d3d-e570-4132-ae58-ed453bdf315a")
 	)
 	(rectangle
-		(start 57.658 32.131)
-		(end 120.65 41.021)
+		(start 60.198 32.131)
+		(end 123.19 41.021)
 		(stroke
 			(width 0)
 			(type solid)
@@ -1671,20 +1681,9 @@
 		)
 		(uuid "01b77600-9882-4501-b0c2-4c1832ff987f")
 	)
-	(text "See pressure source option\nfor corresponding tubing here"
-		(exclude_from_sim no)
-		(at 143.256 26.162 0)
-		(effects
-			(font
-				(size 1.651 1.651)
-			)
-			(justify right)
-		)
-		(uuid "026f40f1-0f8a-4fbe-8494-a5bb3a7cd436")
-	)
 	(text "Pressure source\n(see below for syringe vs house air schematic)"
 		(exclude_from_sim no)
-		(at 89.154 36.83 0)
+		(at 91.694 36.83 0)
 		(effects
 			(font
 				(size 1.651 1.651)
@@ -1717,7 +1716,7 @@
 	)
 	(text "1/16\" ID vacuum tubing"
 		(exclude_from_sim no)
-		(at 214.503 81.28 0)
+		(at 213.36 78.74 0)
 		(effects
 			(font
 				(size 1.651 1.651)
@@ -1767,6 +1766,16 @@
 			)
 		)
 		(uuid "6c9262d9-e6ff-4ccf-847b-31852e5e09a7")
+	)
+	(text "Refer to pressure source"
+		(exclude_from_sim no)
+		(at 213.487 86.614 0)
+		(effects
+			(font
+				(size 1.651 1.651)
+			)
+		)
+		(uuid "6e55a4ff-3542-40f7-9849-d3d6016b9d3b")
 	)
 	(text "House\nvacuum"
 		(exclude_from_sim no)
@@ -1825,7 +1834,7 @@
 	)
 	(text "0.01\" ID PEEK tubing"
 		(exclude_from_sim no)
-		(at 212.471 85.344 0)
+		(at 211.328 82.804 0)
 		(effects
 			(font
 				(size 1.651 1.651)
@@ -2273,7 +2282,7 @@
 	)
 	(symbol
 		(lib_id "bioe_pneumatics:port-directionless")
-		(at 124.46 36.83 90)
+		(at 127 36.83 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2282,7 +2291,7 @@
 		(fields_autoplaced yes)
 		(uuid "4b5f2818-1d7f-4c2c-b792-b0a99e4bbbd4")
 		(property "Reference" "P5"
-			(at 120.142 37.338 0)
+			(at 122.682 37.338 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2291,7 +2300,7 @@
 			)
 		)
 		(property "Value" "~"
-			(at 121.6025 35.56 90)
+			(at 124.1425 35.56 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2299,7 +2308,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 124.46 36.83 0)
+			(at 127 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2308,7 +2317,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 124.46 36.83 0)
+			(at 127 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2317,7 +2326,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 124.46 36.83 0)
+			(at 127 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
