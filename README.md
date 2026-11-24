@@ -1,5 +1,5 @@
 # BiOP
-Python GUI and control scripts for the Biohub Organoid Printer (BiOP).
+Python GUI and control scripts for the Biohub Organoid Printer (BiOP). This repo accompanies an upcoming preprint, which includes analysis of BiOP-generated organoids in https://github.com/czbiohub-sf/biop-analysis.
 
 ## Dependencies
 
@@ -82,10 +82,10 @@ This software is licensed under the BSD 3-Clause License and hardware designs ar
 This repo may include or depend on third-party software and libraries, each of which is licensed under its own terms. Where applicable, these licenses are provided in `THIRD_PARTY_LICENSES/` and noted in source files.
 
 ### Reporting security issues
-If you believe you have found a security issue, please responsibly disclose by contacting us at security@chanzuckerberg.com.
+If you believe you have found a security issue, please responsibly disclose by contacting us at security@biohub.org.
 
 ### Code of conduct
-This project adheres to the Contributor Covenant code of conduct. By participating, you are expected to uphold this code. Please report unacceptable behavior to opensource@chanzuckerberg.com.
+This project adheres to the Contributor Covenant code of conduct. By participating, you are expected to uphold this code. Please report unacceptable behavior to opensource@biohub.org.
 
 ## Acknowledgements
 BiOP was developed by Michelle W.L. Khoo (@mwlkhoo), as a member of Rafael-Gomez Sjoberg's (@rafa-gomez-s) Bioengineering team at Biohub. BiOP was validated and run by Austin Graham, as a Biohub collaborative post-doc fellow from Zev Gartner's lab at UCSF.
