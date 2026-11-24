@@ -77,7 +77,7 @@ Zaber's G-code API requires that all stages are homed before starting its data s
 ## Repository
 
 ### License
-This software is licensed under the BSD 3-Clause License and hardware designs are licensed under the CERN-OHL-P License. See `LICENSE` and `HARDWARE_LICENSE` for full details.
+This software is licensed under the MIT License and hardware designs are licensed under the CERN-OHL-P License. See `LICENSE` and `HARDWARE_LICENSE` for full details.
 
 This repo may include or depend on third-party software and libraries, each of which is licensed under its own terms. Where applicable, these licenses are provided in `THIRD_PARTY_LICENSES/` and noted in source files.
 
