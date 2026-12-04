@@ -1,4 +1,4 @@
-Copyright Biohub 2026.
+Copyright 2026 CZ Biohub SF, LLC.
 
 This source describes Open Hardware and is licensed under the CERN-OHL-P.
 
