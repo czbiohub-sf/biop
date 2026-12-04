@@ -1,3 +1,10 @@
+"""
+Portions of this file uses code which inherits methods from Mad City Labs (MCL)
+DLL Madlib, licensed under the LGPL 2.1 License.
+
+The original license text is included in THIRD_PARTY_LICENSES/MCL_LGPL-2.1.txt.
+"""
+
 import numpy as np
 
 import os

@@ -1,3 +1,10 @@
+"""
+Portions of this file inherits methods from Mad City Labs (MCL) DLL Madlib,
+licensed under the LGPL 2.1 License.
+
+The original license text is included in THIRD_PARTY_LICENSES/MCL_LGPL-2.1.txt.
+"""
+
 from ctypes import c_double, byref
 
 # Import Nanodrive from path defined in configs/local/general.py
